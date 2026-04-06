@@ -1,46 +1,377 @@
 * {
+  margin: 0;
+  padding: 0;
   box-sizing: border-box;
 }
 
+
+html {
+  font-size: 10px;
+}
+
 body {
-  margin: 0;
-  font-family: system-ui, sans-serif;
-  color: black;
-  background-color: white;
+  font-family: 'Audiowide', sans-serif;
+  background-color: #0b0c1e;
+  color: white;
 }
 
+/* NAVIGASJON */
 nav {
+  background-color: #111327;
+  padding: 1.5rem 2rem;
   display: flex;
-  flex-wrap: wrap;
+  justify-content: space-between;
   align-items: center;
-  justify-content: center;
-  padding: 0.5rem;
-  gap: 0.5rem;
-  border-bottom: solid 1px #aaa;
-  background-color: #eee;
+  border-bottom: 2px solid #3a6fc4;
 }
 
-nav a {
-  display: inline-block;
-  min-width: 9rem;
-  padding: 0.5rem;
-  border-radius: 0.2rem;
-  border: solid 1px #aaa;
-  text-align: center;
-  text-decoration: none;
-  color: #555;
+.nav-logo {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #3a6fc4;
 }
 
-nav a[aria-current='page'] {
-  color: #000;
-  background-color: #d4d4d4;
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
 }
 
-main {
-  padding: 1rem;
-}
-
-h1 {
-  font-weight: bold;
+.nav-links a {
   font-size: 1.5rem;
+  color: #cccccc;
+  text-decoration: none;
+}
+
+.nav-links a:hover {
+  color: white;
+  text-decoration: underline;
+}
+
+/* HERO-SEKSJON */
+#hjem {
+  text-align: center;
+  padding: 8rem 2rem;
+  background-color: #0d0f24;
+}
+
+#hjem h1 {
+  font-size: 4rem;
+  margin-bottom: 1.5rem;
+  color: white;
+}
+
+#hjem p {
+  font-size: 1.7rem;
+  color: #aaaaaa;
+  max-width: 650px;
+  margin: 0 auto 3rem auto;
+  line-height: 1.7;
+}
+
+.cta-knapp {
+  font-size: 1.6rem;
+  padding: 1.2rem 3rem;
+  background-color: #3a6fc4;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.cta-knapp:hover {
+  background-color: #2a5aaa;
+}
+
+#cta-melding {
+  margin-top: 1.5rem;
+  font-size: 1.5rem;
+  color: #7ab3ff;
+  min-height: 2rem;
+}
+
+/* OM ARTEMIS */
+#om-artemis {
+  padding: 6rem 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+#om-artemis h2 {
+  font-size: 3rem;
+  margin-bottom: 2rem;
+  color: #3a6fc4;
+}
+
+#om-artemis p {
+  font-size: 1.6rem;
+  color: #cccccc;
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+}
+
+/* MILEPÆLER */
+#milepæler {
+  background-color: #111327;
+  padding: 6rem 2rem;
+}
+
+#milepæler h2 {
+  font-size: 3rem;
+  text-align: center;
+  margin-bottom: 4rem;
+  color: #3a6fc4;
+}
+
+.kort-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.kort {
+  background-color: #1a1e3a;
+  border: 1px solid #3a6fc4;
+  padding: 2.5rem;
+}
+
+.kort:hover {
+  background-color: #1f2447;
+}
+
+.kort h3 {
+  font-size: 1.8rem;
+  color: #7ab3ff;
+  margin-bottom: 1rem;
+}
+
+.kort p {
+  font-size: 1.4rem;
+  color: #aaaaaa;
+  line-height: 1.7;
+}
+
+/* FAKTA */
+#fakta {
+  padding: 6rem 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+#fakta h2 {
+  font-size: 3rem;
+  margin-bottom: 2rem;
+  color: #3a6fc4;
+}
+
+#fakta ul {
+  list-style: disc;
+  padding-left: 2rem;
+}
+
+#fakta li {
+  font-size: 1.6rem;
+  color: #cccccc;
+  line-height: 2;
+}
+
+.mer-knapp {
+  margin-top: 2rem;
+  font-size: 1.5rem;
+  padding: 1rem 2.5rem;
+  background-color: transparent;
+  border: 1px solid #3a6fc4;
+  color: #3a6fc4;
+  cursor: pointer;
+}
+
+.mer-knapp:hover {
+  background-color: #3a6fc4;
+  color: white;
+}
+
+#mer-fakta {
+  display: none;
+  margin-top: 2rem;
+}
+
+#mer-fakta p {
+  font-size: 1.5rem;
+  color: #aaaaaa;
+  line-height: 1.8;
+}
+
+/* FOOTER */
+footer {
+  background-color: #111327;
+  text-align: center;
+  padding: 3rem 2rem;
+  border-top: 2px solid #3a6fc4;
+  font-size: 1.4rem;
+  color: #666666;
+}
+
+/* SCROLL TO TOP */
+#scrollTop {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  background-color: #3a6fc4;
+  color: white;
+  border: none;
+  font-size: 2rem;
+  width: 4.5rem;
+  height: 4.5rem;
+  cursor: pointer;
+  display: none;
+}
+
+#scrollTop:hover {
+  background-color: #2a5aaa;
+}
+
+/* HAMBURGER-KNAPP */
+#hamburger {
+  display: none;
+  background: none;
+  border: none;
+  color: #cccccc;
+  font-size: 2.8rem;
+  cursor: pointer;
+  line-height: 1;
+}
+
+#hamburger:hover {
+  color: white;
+}
+
+/* HERO-BILDE */
+.hero-bilde {
+  width: 100%;
+  max-width: 800px;
+  margin: 3rem auto 0 auto;
+  display: block;
+}
+
+.hero-bilde img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  display: block;
+}
+
+.hero-bilde figcaption {
+  font-size: 1.2rem;
+  color: #666666;
+  text-align: center;
+  padding: 0.8rem 0;
+  font-style: italic;
+}
+
+/* OM ARTEMIS MED BILDE VED SIDEN AV TEKST */
+.om-artemis-innhold {
+  display: flex;
+  gap: 4rem;
+  align-items: flex-start;
+}
+
+.om-artemis-tekst {
+  flex: 1;
+}
+
+.om-artemis-bilde {
+  flex: 0 0 320px;
+}
+
+.om-artemis-bilde img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  display: block;
+}
+
+.om-artemis-bilde figcaption {
+  font-size: 1.2rem;
+  color: #666666;
+  text-align: center;
+  padding: 0.7rem 0;
+  font-style: italic;
+}
+
+/* BILDE I KORT */
+.kort img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  display: block;
+  margin-bottom: 1.5rem;
+}
+
+.kort figcaption {
+  font-size: 1.1rem;
+  color: #555577;
+  font-style: italic;
+  margin-top: 0.8rem;
+}
+
+/* MEDIA QUERIES */
+@media (max-width: 768px) {
+  .nav-links {
+    gap: 1.2rem;
+  }
+
+  #hjem h1 {
+    font-size: 3rem;
+  }
+
+  #hjem p {
+    font-size: 1.5rem;
+  }
+
+  .kort-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .om-artemis-innhold {
+    flex-direction: column;
+  }
+
+  .om-artemis-bilde {
+    flex: 0 0 auto;
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  #hamburger {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 6rem;
+    left: 0;
+    right: 0;
+    background-color: #111327;
+    border-bottom: 2px solid #3a6fc4;
+    flex-direction: column;
+    gap: 0;
+    z-index: 999;
+  }
+
+  .nav-links.åpen {
+    display: flex;
+  }
+
+  .nav-links li a {
+    display: block;
+    padding: 1.5rem 2rem;
+    border-top: 1px solid #1e2245;
+  }
+
+  #hjem {
+    padding: 5rem 1.5rem;
+  }
 }

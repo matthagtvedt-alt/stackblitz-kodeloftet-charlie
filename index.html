@@ -4,20 +4,139 @@
     <title>Home</title>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width" />
-    <!--
-      Need a visual blank slate?
-      Remove all code in `styles.css`!
-    -->
     <link rel="stylesheet" href="styles.css" />
-    <script type="module" src="script.js"></script>
+    <script src="script.js" defer></script>
+    <!-- Extern font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Audiowide&display=swap" rel="stylesheet">
+  
   </head>
   <body>
     <nav>
-      <a href="/" aria-current="page">Home</a>
-      <a href="/page2.html">Other page</a>
+      <div class="nav-logo">MH</div>
+      <button id="hamburger" onclick="toggleMeny()">&#9776;</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#hjem">Hjem</a></li>
+        <li><a href="#om-artemis">Om Artemis</a></li>
+        <li><a href="#milepæler">Milepæler</a></li>
+        <li><a href="#fakta">Fakta</a></li>
+      </ul>
     </nav>
-    <main>
-      <h1>Home page</h1>
-    </main>
+  
+    <!-- SEKSJON 1: HJEM -->
+    <section id="hjem">
+      <h1>NASA Artemis-programmet</h1>
+      <p>Menneskets retur til Månen &mdash; og videre mot Mars.</p>
+      <button class="cta-knapp" onclick="visVelkommen()">Les mer</button>
+      <p id="cta-melding"></p>
+      <figure class="hero-bilde">
+        <img
+          src="https://images-assets.nasa.gov/image/NHQ202211160200/NHQ202211160200~medium.jpg"
+          alt="Artemis I oppskytning, SLS-raketten, Kennedy Space Center, 16. november 2022"
+        />
+        <figcaption>Artemis I, Kennedy Space Center, 16. november 2022, Foto: NASA</figcaption>
+      </figure>
+    </section>
+  
+    <!-- SEKSJON 2: OM ARTEMIS -->
+    <section id="om-artemis">
+      <h2>Hva er Artemis?</h2>
+      <div class="om-artemis-innhold">
+        <div class="om-artemis-tekst">
+          <p>
+            Artemis er NASAs romprogram som har som mål å sende mennesker tilbake til Månen
+            for første gang siden Apollo-programmet i 1972. Programmet er oppkalt etter
+            den greske gudinnen Artemis, som var tvillingsøsteren til Apollon.
+          </p>
+          <p>
+            Et av de viktigste målene med Artemis er å sende den første kvinnen og den første
+            personen med farget hudfarge til Månens overflate. NASA samarbeider med internasjonale
+            partnere og private selskaper som SpaceX for å gjøre dette mulig.
+          </p>
+          <p>
+            På lengre sikt er Artemis også ment som et springbrett mot Mars. Ved å etablere
+            en permanent tilstedeværelse på og rundt Månen, ønsker NASA å lære mer om
+            hvordan mennesker kan leve og arbeide langt fra Jorda.
+          </p>
+        </div>
+        <figure class="om-artemis-bilde">
+          <img
+            src="https://images-assets.nasa.gov/image/ArtemisIICrewPoster/ArtemisIICrewPoster~medium.jpg"
+            alt="Artemis II-besetningen: Reid Wiseman, Victor Glover, Christina Koch og Jeremy Hansen"
+          />
+          <figcaption>Artemis II-besetningen. Fra venstre: Reid Wiseman, Victor Glover, Christina Koch og Jeremy Hansen. Foto: NASA</figcaption>
+        </figure>
+      </div>
+    </section>
+  
+    <!-- SEKSJON 3: MILEPÆLER -->
+    <section id="milepæler">
+      <h2>Viktige milepæler</h2>
+      <div class="kort-grid">
+        <div class="kort">
+          <img
+            src="https://images-assets.nasa.gov/image/KSC-20220614-PH-JBS01_0105/KSC-20220614-PH-JBS01_0105~medium.jpg"
+            alt="Artemis I SLS-raketten på oppskytningsrampen"
+          />
+          <h3>Artemis I (2022)</h3>
+          <p>Den første testflyvningen av SLS-raketten og Orion-kapselen. Ingen besetning, men en vellykket reise rundt Månen.</p>
+          <figcaption>SLS-raketten løfter av, 16. nov. 2022. Foto: NASA</figcaption>
+        </div>
+        <div class="kort">
+          <img
+            src="https://images-assets.nasa.gov/image/NHQ202603300010/NHQ202603300010~medium.jpg"
+            alt="Artemis II-astronautene foran SLS-raketten"
+          />
+          <h3>Artemis II (planlagt 2026)</h3>
+          <p>Fire astronauter skal fly rundt Månen uten å lande. Dette blir det første bemannede flyet med Orion-kapselen.</p>
+          <figcaption>Artemis II-astronautene foran SLS-raketten. Foto: NASA</figcaption>
+        </div>
+        <div class="kort">
+          <img
+            src="https://images-assets.nasa.gov/image/11%2003%2024%20artemis%203%20on%20surface/11%2003%2024%20artemis%203%20on%20surface~medium.jpg"
+            alt="Illustrasjon av SpaceX Starship HLS månelander"
+          />
+          <h3>Artemis III (planlagt)</h3>
+          <p>Første bemannede månelanding siden 1972. SpaceX Human Landing System skal frakte astronautene til overflaten.</p>
+          <figcaption>Illustrasjon av SpaceX Starship HLS månelander. Foto: NASA/SpaceX</figcaption>
+        </div>
+        <div class="kort">
+          <img
+            src="https://images-assets.nasa.gov/image/Artemis%20-%20Gateway%20-%20Artemis%20IV%20-%20Gateway%20Landscape/Artemis%20-%20Gateway%20-%20Artemis%20IV%20-%20Gateway%20Landscape~medium.jpg"
+            alt="Illustrasjon av Gateway-romstasjonen med månen i bakgrunnen"
+          />
+          <h3>Gateway-stasjonen</h3>
+          <p>En liten romstasjon i månebane som skal fungere som base for fremtidige Artemis-oppdrag og forskning.</p>
+          <figcaption>Illustrasjon av Gateway-romstasjonen med månen i bakgrunnen. Foto: NASA</figcaption>
+        </div>
+      </div>
+    </section>
+  
+    <!-- SEKSJON 4: FAKTA -->
+    <section id="fakta">
+      <h2>Visste du at...</h2>
+      <ul>
+        <li>SLS-raketten er den kraftigste NASA noensinne har bygget.</li>
+        <li>Orion-kapselen er laget for å tåle temperaturer på opptil 2 760 °C ved gjeninntreden.</li>
+        <li>Artemis-programmet involverer over 20 land og hundrevis av private selskaper.</li>
+        <li>Astronautene vil lande nær Månens sørpol, der det trolig finnes is.</li>
+      </ul>
+      <button class="mer-knapp" onclick="visMer()">Mer informasjon</button>
+      <div id="mer-fakta">
+        <p>
+          Isen ved Månens sørpol er svært interessant for forskere. Hvis man kan utvinne
+          og rense denne isen, kan den brukes som drikkevann for astronauter, eller splittes
+          opp til hydrogen og oksygen – som kan brukes som drivstoff til raketter.
+          Dette kan gjøre det mulig å fylle drivstoff på Månen istedenfor å frakte alt fra Jorda.
+        </p>
+      </div>
+    </section>
+  
+    <footer>
+      <p>Laget av MH &mdash; Obligatorisk oppgave 3 &mdash; Tema: Verdensrommet</p>
+    </footer>
+  
+    <button id="scrollTop" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })">↑</button>
   </body>
 </html>
