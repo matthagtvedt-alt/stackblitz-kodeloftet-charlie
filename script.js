@@ -1,15 +1,15 @@
 function toggleMeny() {
-    var lenker = document.getElementById('nav-links');
+    var lenker = document.querySelector('#nav-links');
     lenker.classList.toggle('åpen');
   }
   
   function visVelkommen() {
-    document.getElementById('cta-melding').textContent = 'Bla ned for å lære mer om Artemis-programmet!';
-    document.getElementById('om-artemis').scrollIntoView({ behavior: 'smooth' });
+    document.querySelector('#cta-melding').textContent = 'Bla ned for å lære mer om Artemis-programmet!';
+    document.querySelector('#om-artemis').scrollIntoView({ behavior: 'smooth' });
   }
   
   function visMer() {
-    var merFakta = document.getElementById('mer-fakta');
+    var merFakta = document.querySelector('#mer-fakta');
     var knapp = document.querySelector('.mer-knapp');
     if (merFakta.style.display === 'block') {
       merFakta.style.display = 'none';
@@ -23,12 +23,12 @@ function toggleMeny() {
   var navLenker = document.querySelectorAll('.nav-links a');
   for (var i = 0; i < navLenker.length; i++) {
     navLenker[i].addEventListener('click', function () {
-      document.getElementById('nav-links').classList.remove('åpen');
+      document.querySelector('#nav-links').classList.remove('åpen');
     });
   }
   
   window.addEventListener('scroll', function () {
-    var knapp = document.getElementById('scrollTop');
+    var knapp = document.querySelector('#scrollTop');
     if (window.scrollY > 300) {
       knapp.style.display = 'block';
     } else {
